@@ -1,0 +1,8 @@
+/esp32_camera_mjpeg_multiclient/home_wifi_multi.h
+/esp32_camera_mjpeg_multiclient/debug.cfg
+/esp32_camera_mjpeg_multiclient/debug_custom.json
+/esp32_camera_mjpeg_multiclient/esp32.svd
+/build/
+*.bin
+*.elf
+*.exe
